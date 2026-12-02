@@ -7,7 +7,7 @@
 !>
 module lfric_xios_utils_mod
 
-  use constants_mod,            only: i_def, r_def, str_def, str_long
+  use constants_mod,            only: i_def, r_def, r_second, str_def, str_long
   use file_mod,                 only: FILE_OP_OPEN, FILE_MODE_READ
   use lfric_ncdf_dims_mod,      only: lfric_ncdf_dims_type
   use lfric_ncdf_field_mod,     only: lfric_ncdf_field_type
@@ -155,7 +155,7 @@ module lfric_xios_utils_mod
 
     ! Local variables for XIOS interface
     integer(i_def)                :: n_t, t, n_t_buf(1)
-    real(r_def), allocatable      :: input_data(:)
+    real(r_second), allocatable   :: input_data(:)
     character(str_def)            :: time_units, ref_date_str, var_id, dim_id
     character(str_def)            :: time_meta_buf(2)
     character(str_long)           :: unit_attr
